@@ -2,7 +2,7 @@ Welcome to the deeplearning_course wiki!
 
 # Tips
 
-Installing some fancy features to your Jupyter Notbooks thru [`nbextensions`](https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/install.html).
+Installing some fancy features to your Jupyter Notebooks through [`nbextensions`](https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/install.html).
 
 ```
 conda activate <your environ>  # ignore this line if you don't use an especific environ
